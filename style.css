@@ -85,21 +85,7 @@ h5 { font-size: 1rem; margin: .9rem 0 .5rem; }
 .switch button[aria-pressed="true"] { color: #161927; background: var(--gold); border-color: var(--gold); font-weight: 700; }
 .version + .version { margin-top: 1.3rem; }
 .version figure > figcaption { padding-top: .45rem; }
-.campus-chart { background: var(--panel); border: 1px solid var(--line); padding: clamp(.5rem, 2vw, 1.3rem); margin-top: .85rem; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; }
-.campus-chart > figcaption { grid-column: 1 / -1; border-bottom: 1px solid var(--line); color: var(--text); font-size: 1.13rem; font-weight: 700; padding: 0 0 .45rem !important; }
-.campus-chart figcaption span { color: var(--muted); font-size: .82rem; font-weight: 500; margin-left: .4rem; }
-.plot p { margin: 0 0 .15rem; font-size: .86rem; color: var(--muted); }
-.plot .nes { fill: var(--gold); fill-opacity: .09; }
-.plot .nes-edge { stroke: var(--gold); stroke-dasharray: 4 4; }
-.plot .nes-label { fill: var(--gold); font-size: 13px; }
-.plot .grid { stroke: var(--line); }
-.plot .axis { fill: var(--muted); font-size: 14px; }
-.rate-line { fill: none; stroke: var(--blue); stroke-width: 2.5; }
-.rate-point { fill: var(--blue); stroke: var(--blue); stroke-width: 2; }
-.rate-point.older { fill: var(--panel); }
-.spend-bar { fill: var(--teal); fill-opacity: .8; }
-.chart-value { fill: var(--blue); font-size: 15px; font-weight: 700; text-anchor: middle; }
-.chart-value.cost { fill: var(--teal); }
+.revised-portrait + .revised-portrait { margin-top: 1rem; }
 .table-wrap { overflow-x: auto; }
 table { border-collapse: collapse; width: 100%; text-align: left; font-size: .88rem; }
 th, td { padding: .48rem .55rem; border-bottom: 1px solid var(--line); }
@@ -108,7 +94,6 @@ caption { text-align: left; padding: .3rem .55rem; color: var(--muted); }
 .sources h2 { font-size: clamp(1.8rem, 3.2vw, 3rem); }
 .sources ul { padding-left: 1.3rem; color: var(--muted); }
 footer { display: flex; justify-content: space-between; gap: 1rem; color: var(--muted); padding-block: 1.5rem; border-top: 1px solid var(--line); font-size: .85rem; }
-@media (max-width: 880px) { .campus-chart { grid-template-columns: 1fr; } }
 @media (max-width: 700px) {
   .masthead { flex-wrap: wrap; padding-block: .8rem; gap: .4rem 1rem; }
   .hero, .story-shell { grid-template-columns: 1fr; }
